@@ -1,0 +1,23 @@
+{
+  "pinned": [
+    {
+      "id": "example-pinned-1",
+      "title": "Welcome to the Imageboard",
+      "content": "These are pinned posts curated by admins.",
+      "imageUrl": "",
+      "createdAt": 1710000000000,
+      "updatedAt": 1710000000000
+    },
+    {
+      "id": "example-pinned-2",
+      "title": "How to post",
+      "content": "Write a title, text, or paste an image URL.",
+      "imageUrl": "",
+      "createdAt": 1710000001000,
+      "updatedAt": 1710000001000
+    }
+  ],
+  "user": []
+}
+
+
